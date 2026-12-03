@@ -18,7 +18,7 @@ DT, STEPS = 0.1, 650          # 65 s, slightly more than one loop
 V_CMD, W_CMD = 1.0, 0.1       # forward speed [m/s], turn rate [rad/s] -> circle with radius 10 m
 SIG_V, SIG_W = 0.15, 0.05     # odometry noise
 W_BIAS = 0.015                # small gyro bias (unknown to the filter) -> drift
-SIG_R, SIG_B = 0.20, 0.03     # sensor noise: range [m], bearing [rad]
+SIG_R, SIG_B = 2.0, 0.03     # sensor noise: range [m], bearing [rad]
 MAX_RANGE = 6.0               # sensor range [m]
 
 # 12 landmarks around the circular path (centre (0, 10)), alternating inside/outside

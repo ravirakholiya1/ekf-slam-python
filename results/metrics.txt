@@ -1,4 +1,4 @@
 Steps: 650 (65 s), landmarks seen: 12/12
-Position RMSE  dead reckoning: 5.47 m   EKF-SLAM: 0.86 m
-Final position error  dead reckoning: 7.83 m   EKF-SLAM: 0.01 m
-Mean landmark error: 0.26 m (max 0.48 m)
+Position RMSE  dead reckoning: 5.47 m   EKF-SLAM: 10.85 m
+Final position error  dead reckoning: 7.83 m   EKF-SLAM: 0.56 m
+Mean landmark error: 10.48 m (max 18.78 m)
